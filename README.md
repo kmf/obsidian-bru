@@ -9,6 +9,9 @@ A warm, readable Obsidian theme with two variants that follow your system's ligh
 
 Part of the [bru](https://github.com/kmf/bru) colorscheme. See the [live palette preview](https://kmf.github.io/bru/).
 
+![bru-espresso (dark)](dark.png)
+![bru-latte (light)](light.png)
+
 ## Install
 
 ### From Obsidian (once published)
