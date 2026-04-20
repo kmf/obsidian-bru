@@ -1,0 +1,8 @@
+{
+  "name": "obsidian-bru",
+  "version": "1.0.0",
+  "description": "A lekker colorscheme for Obsidian — warm coffee tones, selenized accents.",
+  "scripts": {
+    "version": "node version-bump.mjs && git add manifest.json versions.json"
+  }
+}
